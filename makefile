@@ -1,0 +1,1 @@
+g++ main.cpp prog.cpp -o pz6
